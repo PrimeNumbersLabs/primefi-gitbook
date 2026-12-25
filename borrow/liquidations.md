@@ -4,7 +4,7 @@ Liquidation becomes available when a borrower's Health Factor falls below 1, mea
 
 <figure><img src="../.gitbook/assets/image (135).png" alt=""><figcaption></figcaption></figure>
 
-Repaying debt or supplying additional eligible collateral can improve Health Factor, but execution, oracle movement, reserve liquidity, and pause state can affect whether a protective transaction succeeds in time.
+Liquidations are still active on v2. Repaying debt raises the Health Factor. New collateral can't be added, because v2 deposits closed on 23 December 2026. Prices can move before a repayment is confirmed, so don't wait until the Health Factor is close to 1.
 
 ## Liquidators
 

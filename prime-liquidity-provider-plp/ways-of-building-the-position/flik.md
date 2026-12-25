@@ -1,5 +1,14 @@
 # Flik Positions
 
+{% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+{% hint style="warning" %}
+Flik with **Borrow** as the source needs a new v2 loan, and v2 borrows are closed.
+{% endhint %}
+
+
 ## **How it Works**
 
 Imagine you have HYPE and want to enter the PRFI-HYPE pool. The traditional process for doing so is quite cumbersome.

@@ -1,7 +1,7 @@
 # Lend
 
-{% hint style="danger" %}
-Check [Market Status](../security/market-status.md) before interacting. Supplying, borrowing, repaying, and withdrawing can be unavailable while a market is paused.
+{% hint style="warning" %}
+**On v2 you can withdraw and repay, but not deposit or borrow.** PrimeFi v2 has been withdraw-only since 23 December 2026. The deposit and borrow steps below describe how v2 worked before that date. See [Market Status](../security/market-status.md).
 {% endhint %}
 
 ### Lending Workflow
@@ -36,7 +36,7 @@ PrimeFi utilizes LayerZero messaging, allowing the asset you borrow to reside **
 | ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Withdraw underlying**             | In **Dashboard → Withdraw**, choose the asset and amount, then confirm the transaction. The contract validates the latest position state and blocks a collateral withdrawal that would make the Health Factor invalid. |
 | **Use pTokens without withdrawing** | Your supplied position is represented by **pTokens** (for example, `pUSDC`). They may be transferable or supported by other DeFi integrations, but transfer validation, collateral effects, and third-party risks apply. The interest-bearing claim follows the pToken holder. |
-| **Liquidity or market constraints** | A withdrawal can fail if the reserve lacks available liquidity, is paused, or another on-chain validation fails. UI values are informational and can change before the transaction executes. |
+| **Liquidity or market constraints** | A withdrawal can fail if the reserve lacks available liquidity or another on-chain validation fails. UI values are informational and can change before the transaction executes. |
 
 ***
 

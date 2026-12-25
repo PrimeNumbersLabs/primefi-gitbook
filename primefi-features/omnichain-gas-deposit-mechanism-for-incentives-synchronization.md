@@ -1,5 +1,10 @@
 # Omnichain Gas Deposit for Incentive Synchronization
 
+{% hint style="warning" %}
+PRFI rewards on v2 ended on 2 October 2026, so there is no reason to add new prepaid gas for rewards. This mechanism is not needed on PrimeFi v3, where rewards are earned and claimed on each chain. See [Market Status](../security/market-status.md).
+{% endhint %}
+
+
 ## Purpose
 
 PrimeFi's reward architecture can mirror eligible activity from a sidechain incentives controller to the Base mainchain incentives controller. Cross-chain message delivery requires native gas on the sending side.

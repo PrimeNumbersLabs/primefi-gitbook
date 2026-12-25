@@ -14,6 +14,10 @@ Depending on the contract and assigned role, authorized operators can exercise c
 
 These permissions enable rapid emergency response, but they also create centralization, operational, and administrator-compromise risk.
 
+## Planned for v3
+
+PrimeFi v3 is planned to launch with a multisig and a timelock, so that no single key controls the protocol and changes are visible before they take effect. The signers, thresholds and contract addresses will be published here before launch.
+
 ## Recommended transition
 
 PrimeFi's governance roadmap recommends migrating critical administrative control to a properly configured multisignature wallet. That transition should include:

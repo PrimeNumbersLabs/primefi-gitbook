@@ -4,8 +4,8 @@ description: Flash-loan mechanics; availability depends on market status and res
 
 # Flash Loans
 
-{% hint style="danger" %}
-Check [Market Status](../security/market-status.md). Flash loans are unavailable while the relevant lending market is paused.
+{% hint style="warning" %}
+PrimeFi v2 has been withdraw-only since 23 December 2026. A flash loan can no longer be left open as a normal loan, and the size of a flash loan is limited by the little liquidity left in each reserve. See [Market Status](../security/market-status.md).
 {% endhint %}
 
 Flash loans allow a caller to borrow available liquidity without posting collateral, provided the principal and configured premium are returned before the same transaction finishes. If repayment fails, the transaction reverts.
@@ -22,7 +22,7 @@ Atomic repayment protects the flash-loan leg from becoming unsecured debt. It do
 
 1. **Atomicity** – Borrow, use the funds, and repay (amount + fee) all happen in a single, indivisible transaction.
 2. **Repayment enforcement** – A successful flash loan leaves no outstanding flash-loan principal. This protection does not cover losses caused through another protocol action or vulnerability in the same transaction.
-3. **Fee structure** – A configured premium is added to the repayment and distributed according to the deployment's current configuration. Callers should read the on-chain parameters rather than assume a fixed fee.
+3. **Fee structure** – A configured premium is added to the repayment. It was 0.09% on all three networks on 25 December 2026. Read `FLASHLOAN_PREMIUM_TOTAL` on the LendingPool for the current value.
 4. **Liquidity bound** – The requested amount cannot exceed the reserve's available liquidity at execution time. Flash-loan demand still uses that liquidity during the transaction and can compete with other transactions.
 
 ## Risks and Controls

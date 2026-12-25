@@ -4,6 +4,11 @@ description: Vest earned PRFI emissions, or Flik them into pLP without paying th
 
 # Vesting
 
+{% hint style="info" %}
+No new PRFI is being earned on v2: rewards ended on 2 October 2026. This page covers the PRFI you already earned, which keeps vesting and can still be claimed. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+
 Vesting is where the PRFI you earned from the lending markets (as boosted emissions) sits during its 90-day maturation period. You can let it vest in full, exit early with a penalty, or Flik it into a new pLP lock.
 
 {% hint style="info" %}

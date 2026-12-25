@@ -1,8 +1,13 @@
 ---
-description: Activate PRFI emissions on your deposits and borrows by locking pLP.
+description: See and manage your pLP locks on PrimeFi v2.
 ---
 
 # Boost & Locks tab
+
+{% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
 
 The **Boost & Locks** tab is the entry point to the pLP system. It shows the gap between your current locked pLP value and the **5% threshold** required to start earning PRFI emissions on your deposits and borrows in the markets, and it is where you create, view and manage your locks.
 
@@ -23,7 +28,7 @@ The pLP page is organised into **two** tabs: **Boost & Locks** (this page — el
 To activate PRFI emissions for both deposits and loans, you must lock a minimum of **5% of your deposit's USD value in pLP tokens** on the relevant chain.
 
 {% hint style="info" %}
-PRFI emissions on the lending markets are streamed by the `ChefIncentivesController` contract. Emissions are only active on chains where the chef is currently funded — at the moment that's primarily **Base**. The Boost tab will show an explicit "Emissions inactive" banner on chains where the chef isn't streaming, so the eligibility check doesn't silently look broken.
+PRFI emissions on the lending markets are streamed by the `ChefIncentivesController` contract. The v2 emission period on Base ended on 2 October 2026.
 {% endhint %}
 
 For the full pLP eligibility model and how it composes with multipliers, see:

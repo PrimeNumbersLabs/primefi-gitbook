@@ -4,6 +4,11 @@ description: Safeguarding Your Investments from Liquidation
 
 # Health Factor
 
+{% hint style="warning" %}
+**On v2, repaying is the way to raise your Health Factor.** New collateral can't be added, because deposits closed on 23 December 2026. Positions below 1 can still be liquidated. See [Loan Repayment](loan-repayment.md) and [Market Status](../security/market-status.md).
+{% endhint %}
+
+
 The Health Factor acts as a numerical measure of the security of your deposited assets in relation to your borrowed assets and their inherent value. A higher Health Factor indicates greater protection of your funds from potential liquidation.
 
 <figure><img src="../.gitbook/assets/image (131).png" alt=""><figcaption></figcaption></figure>

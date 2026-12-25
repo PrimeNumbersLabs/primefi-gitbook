@@ -1,5 +1,10 @@
 # Manual Positions
 
+{% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+
 * **How it works**
 
 To manually create a position in the pLP, we need to go to the PRFI/native token pool on the network. We will add a position with a specific composition and receive our LP token, which will represent that position.

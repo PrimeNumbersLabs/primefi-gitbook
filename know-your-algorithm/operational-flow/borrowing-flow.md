@@ -1,5 +1,10 @@
 # Borrowing Flow
 
+{% hint style="warning" %}
+**New borrows are closed on v2.** PrimeFi v2 has been withdraw-only since 23 December 2026. Deposits and borrows open again with PrimeFi v3, planned for March 2027. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+
 #### Borrowing Flow
 
 1. **Borrow request and validation:** A user with eligible collateral calls `borrow(asset, amount, interestRateMode, referralCode, onBehalfOf)` on `LendingPool`. The Aave v2-derived function signature retains `interestRateMode`, but every live reserve on Base, HyperEVM, and XDC accepts **variable-rate borrowing only**; stable borrowing is disabled by reserve configuration. `ValidationLogic.validateBorrow` checks reserve state, available liquidity, borrowing configuration, collateral value, existing debt, per-reserve LTV, and Health Factor using the oracle prices available at execution.

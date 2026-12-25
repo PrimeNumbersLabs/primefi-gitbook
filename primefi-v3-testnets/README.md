@@ -7,7 +7,7 @@ description: >-
 
 # PrimeFi v3 Testnets
 
-PrimeFi v3 is the next generation of PrimeFi's money markets, built on **Aave v3.7**. Before it launches on mainnet, five testnet markets let you try every feature with free test tokens:
+PrimeFi v3 is the next generation of PrimeFi's money markets, built on **Aave v3.7**. The mainnet launch is planned for March 2027, and v3 does not launch until every v2 deposit is covered. Until then, five testnet markets let you try every feature with free test tokens at [beta.primefi.xyz](https://beta.primefi.xyz/):
 
 | Market | Chain ID | Gas token | Previews | Reserves | Prices |
 | ------ | -------- | --------- | -------- | -------- | ------ |
@@ -28,6 +28,8 @@ These markets are **testnets**. Test tokens and test PRFI have no value, and tes
 | | PrimeFi v2 | PrimeFi v3 |
 | --- | ---------- | ---------- |
 | Lending engine | Aave v2 fork | Aave v3.7 |
+| Supply and borrow caps | None | On every market |
+| Admin control | Operator roles, no timelock | Multisig and timelock, planned for mainnet |
 | PRFI rewards | Synced to Base by cross-chain message | Earned and claimed on each chain |
 | Prepaid gas on HyperEVM / XDC | Required | **Not needed** |
 | Eligibility for PRFI | Locked pLP worth 5% of deposits | Same rule, per v3 market |
@@ -36,7 +38,7 @@ v3 also brings **E-Mode** categories (higher borrowing power for correlated asse
 
 ### Start testing
 
-1. Open the [PrimeFi app](https://app.primefi.xyz/) and connect your wallet.
+1. Open [beta.primefi.xyz](https://beta.primefi.xyz/) and connect your wallet. The main app at app.primefi.xyz shows the v2 markets only.
 2. Open the market selector, choose **Browse all markets** and pick a market marked **Testnet** (for example **Base Sepolia v3**). The app asks your wallet to switch to, and if needed add, the network.
 3. Get gas for that network from its faucet (below).
 4. On the dashboard, click **Get test tokens** and mint test assets, test PRFI and test pLP.
@@ -78,7 +80,7 @@ Every v3 testnet reserve emits test PRFI to eligible suppliers and borrowers. Th
 2. Mint test pLP with **Get test tokens**. A test pLP is worth about $1, so one mint (1,000 pLP) covers up to about $22,000 of deposits.
 3. Click **Lock pLP** in the **PRFI rewards** card. Test pLP locks for 30 days.
 4. Once your lock qualifies, the card offers **Start earning**: one transaction starts your PRFI right away. Otherwise it starts at the next eligibility refresh, which runs about every 20 minutes.
-5. Click **Claim** whenever you like. On testnets PRFI goes straight to your wallet; on mainnet it will vest in MultiFeeDistribution, like v2 emissions.
+5. Click **Claim** whenever you like. On testnets PRFI goes straight to your wallet; on mainnet it is planned to vest, as it does on v2.
 
 {% hint style="warning" %}
 Eligibility is re-checked as prices move, deposits grow and locks expire. The card warns you when your lock no longer covers your deposits and shows how much more pLP to lock. Keep a buffer above 5% to stay eligible.

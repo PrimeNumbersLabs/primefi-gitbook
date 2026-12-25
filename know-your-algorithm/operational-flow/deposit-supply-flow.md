@@ -1,5 +1,10 @@
 # Deposit (Supply) Flow
 
+{% hint style="warning" %}
+**New deposits are closed on v2.** PrimeFi v2 has been withdraw-only since 23 December 2026. Deposits and borrows open again with PrimeFi v3, planned for March 2027. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+
 #### Deposit (Supply) Flow
 
 1. **User Deposits Collateral:** A user calls `deposit(asset, amount, onBehalfOf, referralCode)` on the LendingPool to supply an asset. The contract validates the deposit (e.g. amount > 0) and determines the corresponding aToken for that asset. It then updates the asset’s reserve state by accruing any pending interest: `updateState()` calculates how much interest has accumulated since last update and updates indices, also minting any protocol reserve interest to the treasury. Next, `updateInterestRates()` is called to recompute the new liquidity rate and borrow rates given the increased liquidity from this deposit. The underlying tokens are then transferred from the user into the aToken contract (using `safeTransferFrom`). The user receives aToken balance minted via `aToken.mint(onBehalfOf, amount, currentLiquidityIndex)`. If the user had no prior aToken balance, their deposit is now marked as collateral by default (making it available to borrow against). The result: the user holds aTokens, and the pool’s available liquidity increases by the deposit. The transaction emits a `Deposit` event recording the action. From now on, the user’s aTokens will increase in value as interest accrues (reflected by the growing liquidity index).

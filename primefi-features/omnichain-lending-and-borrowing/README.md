@@ -1,7 +1,7 @@
 # Omnichain Lending & Borrowing
 
-{% hint style="danger" %}
-Check [Market Status](../../security/market-status.md) before interacting. Cross-chain configuration does not imply that the origin or destination market is currently available.
+{% hint style="warning" %}
+**Cross-chain borrowing is closed on v2, like every new borrow.** PrimeFi v2 has been withdraw-only since 23 December 2026. Deposits and borrows open again with PrimeFi v3, planned for March 2027. See [Market Status](../../security/market-status.md).
 {% endhint %}
 
 PrimeFi lets you **open a borrow on one network** and **receive the borrowed asset on another**, without manual bridging.\

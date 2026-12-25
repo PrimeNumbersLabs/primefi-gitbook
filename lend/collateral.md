@@ -1,5 +1,10 @@
 # Collateral
 
+{% hint style="warning" %}
+New collateral can't be added on v2, because deposits closed on 23 December 2026. If you have a loan, repaying it is the way to raise your Health Factor. See [Market Status](../security/market-status.md).
+{% endhint %}
+
+
 After depositing an asset, you can choose whether to use it as collateral. Collateralizing an asset activates your borrowing power, but it also makes the asset available for partial liquidation if your account becomes insolvent.
 
 You can enable collateralization on the asset details page or through the Dashboard (shown below).

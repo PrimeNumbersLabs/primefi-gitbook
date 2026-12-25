@@ -1,8 +1,13 @@
 ---
-description: PrimeFi's eligibility and incentive engine — lock pLP to unlock PRFI emissions and earn protocol fees.
+description: How PRFI liquidity (pLP) works on PrimeFi, and what still applies on v2.
 ---
 
 # Prime Liquidity Provider (pLP)
+
+{% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../security/market-status.md).
+{% endhint %}
+
 
 **Prime Liquidity Provider (pLP)** is PrimeFi's mechanism for aligning long-term participants with the protocol. Lock pLP tokens (PRFI paired with the chain's base asset — ETH, HYPE, or XDC) to:
 
