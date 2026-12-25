@@ -1,5 +1,10 @@
 # PrimeFi Reward System
 
+{% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../security/market-status.md).
+{% endhint %}
+
+
 PrimeFi's reward system combines standard lending-protocol incentives with conditional programs for qualifying pLP and PRFI NFT participants. Eligibility, rates, and distributions depend on live market activity, current contract configuration, program terms, exclusions, and available funding. Nothing in this section promises a guaranteed payout, APR, or yield.
 
 ## Explore the Reward Programs

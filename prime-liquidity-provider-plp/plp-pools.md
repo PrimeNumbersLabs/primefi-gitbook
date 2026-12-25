@@ -15,7 +15,7 @@ PrimeFi supports two liquidity-pool types per network. Only one of them is eligi
 
 ### Mainnet pools (live)
 
-External DEX pools can remain live independently of PrimeFi lending-market status. A PrimeFi pause may still disable Flik, borrowing, or other protocol-assisted pLP workflows. Check [Market Status](../security/market-status.md) before using those features.
+External DEX pools can remain live independently of PrimeFi lending-market status. PRFI rewards on v2 ended on 2 October 2026, and Flik with **Borrow** as the source is closed together with v2 borrows. See [Market Status](../security/market-status.md).
 
 #### Base
 

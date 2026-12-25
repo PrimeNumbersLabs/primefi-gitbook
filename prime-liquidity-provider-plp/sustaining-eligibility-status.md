@@ -1,6 +1,11 @@
 # Sustaining Eligibility Status
 
 {% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../security/market-status.md).
+{% endhint %}
+
+
+{% hint style="warning" %}
 At the time of writing, the required pLP-to-deposit ratio is configured at **5%**. This is an adjustable protocol parameter; verify the current requirement in the app and on-chain.
 {% endhint %}
 

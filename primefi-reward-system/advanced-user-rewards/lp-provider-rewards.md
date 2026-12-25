@@ -1,5 +1,10 @@
 # LP Provider Rewards
 
+{% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+
 Lenders may go one step further than earning the supply-side interest associated with their lending position.
 
 This situation arises when a lender locks the currently required value of the network's **configured pLP staking token**. The ratio is configurable and was 5% at the time of writing. Not every LP or concentrated-liquidity position qualifies; verify the current ratio and eligible contract on the [pLP Pools](../../prime-liquidity-provider-plp/plp-pools.md) page and on-chain.

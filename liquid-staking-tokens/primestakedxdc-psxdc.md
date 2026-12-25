@@ -1,7 +1,7 @@
 # PrimeStakedXDC (psXDC)
 
-{% hint style="danger" %}
-Check [Market Status](../security/market-status.md) for current availability. Configuration details below do not imply transaction availability on a paused market.
+{% hint style="warning" %}
+**Supplying and borrowing psXDC is closed on v2.** PrimeFi v2 has been withdraw-only since 23 December 2026. Deposits and borrows open again with PrimeFi v3, planned for March 2027. See [Market Status](../security/market-status.md).
 {% endhint %}
 
 ## What psXDC is

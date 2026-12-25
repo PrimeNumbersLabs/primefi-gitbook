@@ -1,7 +1,7 @@
 # Borrow
 
-{% hint style="danger" %}
-Check [Market Status](../security/market-status.md). Borrowing is unavailable while the selected market is paused.
+{% hint style="warning" %}
+**New borrows are closed on v2, and repayments stay open.** PrimeFi v2 has been withdraw-only since 23 December 2026. Deposits and borrows open again with PrimeFi v3, planned for March 2027. See [Market Status](../security/market-status.md).
 {% endhint %}
 
 PrimeFi lets users borrow supported assets against eligible supplied collateral. Borrowing capacity depends on collateral value, each reserve's risk parameters, current debt, oracle prices, and available liquidity. If a position's Health Factor falls below `1`, it becomes eligible for liquidation; reserve liquidation thresholds are inputs used to calculate that Health Factor.

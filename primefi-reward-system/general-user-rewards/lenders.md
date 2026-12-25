@@ -1,5 +1,10 @@
 # Lenders
 
+{% hint style="info" %}
+v2 is closed to new deposits. Existing deposits keep earning interest until they are withdrawn, capped at 15% APY. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+
 ## Rewards for lenders
 
 pTokens holders enjoy continuous earnings that dynamically adjust to market conditions, driven by:

@@ -1,8 +1,10 @@
 # How to Deposit?
 
-{% hint style="danger" %}
-Check [Market Status](../security/market-status.md) first. Deposits cannot be made while a market is paused.
+{% hint style="warning" %}
+**New deposits are closed on v2.** PrimeFi v2 has been withdraw-only since 23 December 2026. Deposits and borrows open again with PrimeFi v3, planned for March 2027. See [Market Status](../security/market-status.md).
 {% endhint %}
+
+The steps below describe how deposits worked on v2, for reference. To try deposits with free test tokens, use the [PrimeFi v3 Testnets](../primefi-v3-testnets/README.md).
 
 1. Open **Markets** and select the network you intend to use: Base, HyperEVM, or XDC.
 2. Confirm that your wallet is connected to the same network and that the selected market is operational.

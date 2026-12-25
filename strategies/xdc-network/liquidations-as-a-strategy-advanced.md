@@ -1,5 +1,10 @@
 # Liquidations as a Strategy (Advanced)
 
+{% hint style="info" %}
+Liquidations are still active on v2. New deposits and borrows closed on 23 December 2026, so a liquidator needs its own funds or a flash loan that is repaid in the same transaction. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+
 > ⚠️ **Professional-Level Risk**\
 > Acting as a liquidator is a specialized role.\
 > Mistakes can lead to losses due to slippage, gas costs, or bugs.\

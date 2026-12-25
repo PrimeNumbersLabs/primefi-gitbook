@@ -4,6 +4,11 @@ description: Overview
 
 # Introduction
 
+{% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../security/market-status.md).
+{% endhint %}
+
+
 PrimeFi has been forged using components from leading lending protocols in the sector. Moreover, PrimeFi has introduced new and innovative systems through which users can acquire many more benefits than those distributed by other lending protocols.
 
 ### General User Rewards&#x20;

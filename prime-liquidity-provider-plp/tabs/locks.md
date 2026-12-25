@@ -4,6 +4,11 @@ description: Lock pLP, manage active locks, relock or rely on auto-relock.
 
 # Locks
 
+{% hint style="warning" %}
+**PRFI rewards on v2 deposits and borrows ended on 2 October 2026.** Locking pLP no longer activates them. Locked pLP still shares platform fees, and it can't be unlocked early. PrimeFi v3 is planned to use pLP again. See [Market Status](../../security/market-status.md).
+{% endhint %}
+
+
 Lock management is where you actively manage your pLP locks: create new locks, monitor active ones, relock expired positions, and toggle auto-relock.
 
 {% hint style="info" %}

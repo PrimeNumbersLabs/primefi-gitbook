@@ -6,13 +6,31 @@ description: Recent additions and improvements to the PrimeFi app.
 
 A roundup of the latest user-facing changes in the PrimeFi app.
 
-{% hint style="success" %}
-**Market status — 16 September 2026:** PrimeFi v2 markets on HyperEVM, Base, and XDC are operational. Read [Market Status](security/market-status.md) before interacting with a market.
-{% endhint %}
+### December 2026: v2 is withdraw-only, v3 is planned for March 2027
+
+Since 23 December 2026, PrimeFi v2 on Base, HyperEVM and XDC accepts withdrawals, repayments and liquidations, and no new deposits or borrows. Every repayment now stays in the pool for depositors.
+
+**We will cover every v2 deposit before PrimeFi v3 launches.** v3 is planned for March 2027.
+
+* [Market Status](security/market-status.md): what works today, and what happens next
+* [Withdraw](lend/withdraw.md) and [Loan Repayment](borrow/loan-repayment.md): the steps
+* [Read the announcement](https://medium.primenumbers.xyz/primefi-is-moving-to-v3-and-coming-back-stronger-63ec4e55567b)
+
+### December 2026: deposit rates capped at 15% APY
+
+Deposit rates are capped at 15% APY on every v2 market: on XDC since September 2026, and on Base and HyperEVM since 17 December 2026. See [Interest Rate Model](borrow/interest-rate-model.md).
+
+### October 2026: PRFI rewards on v2 ended
+
+PRFI rewards on v2 deposits and borrows ended on 2 October 2026. PRFI you already earned keeps vesting, and you can still claim it. See [Vesting](prime-liquidity-provider-plp/tabs/vesting.md).
 
 ### PrimeFi v3 on testnet
 
-**PrimeFi v3**, built on Aave v3.7, is live on five testnets: Base Sepolia, Ethereum Sepolia, Arbitrum Sepolia, XDC Apothem and HyperEVM testnet. Switch the header toggle to **v3**, mint free test tokens with **Get test tokens**, and try E-Mode, Multiply, pLP locks and PRFI rewards that are earned and claimed on each chain. Found something? Use the **Feedback** tab. See [PrimeFi v3 Testnets](primefi-v3-testnets/README.md).
+**PrimeFi v3**, built on Aave v3.7, is live on five testnets: Base Sepolia, Ethereum Sepolia, Arbitrum Sepolia, XDC Apothem and HyperEVM testnet. Open [beta.primefi.xyz](https://beta.primefi.xyz/), mint free test tokens with **Get test tokens**, and try E-Mode, Multiply, pLP locks and PRFI rewards that are earned and claimed on each chain. Found something? Use the **Feedback** tab. See [PrimeFi v3 Testnets](primefi-v3-testnets/README.md).
+
+## Earlier updates
+
+These features shipped before v2 became withdraw-only.
 
 ### psXDC markets on Base and HyperEVM
 
