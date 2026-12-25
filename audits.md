@@ -33,7 +33,7 @@ An audit is a point-in-time assessment, not a guarantee that a deployment is sec
 | Field      | Detail                                                                                                                                            |
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Scope**  | Lending markets, liquidation engine, Chainlink oracle integration                                                                                 |
-| **Date**   | April 2025                                                                                                                                        |
+| **Date**   | 21 May 2025 (final version) |
 | **Status** | Report published; findings and remediation claims should be evaluated against the report's reviewed revision and deployed code                  |
 | **Report** | [https://drive.google.com/file/d/1TLig0aCVzmdpwOvYbE\_S3JX-BOYIGwVG/view](https://drive.google.com/file/d/1TLig0aCVzmdpwOvYbE_S3JX-BOYIGwVG/view) |
 
@@ -43,14 +43,27 @@ An audit is a point-in-time assessment, not a guarantee that a deployment is sec
 
 <details>
 
-<summary><strong>🔍 Full Audit #2 — QuillAudits</strong></summary>
+<summary><strong>🔍 Audit #2 — QuillAudits</strong></summary>
 
 | Field      | Detail                                                                               |
 | ---------- | ------------------------------------------------------------------------------------ |
-| **Scope**  | Cross-chain messaging (LayerZero), security-admin modules                            |
-| **Date**   | May 2025                                                                             |
-| **Status** | Public report page available; formal sign-off has not been independently verified for this documentation |
+| **Scope**  | `RewardDistributionController`, an earlier contract for tracking and vesting PRFI rewards across networks |
+| **Date**   | 28 May to 7 June 2025 |
+| **Status** | Report published: 5 findings (3 medium, 2 low), of which 4 are resolved and 1 is acknowledged |
 | **Report** | [See report](https://www.quillaudits.com/leaderboard/prime-numbers/prime-numbers-v3) |
+
+</details>
+
+***
+
+<details>
+
+<summary><strong>⏳ Reward system audit — QuillAudits (not finished)</strong></summary>
+
+| Field      | Detail                                                     |
+| ---------- | ---------------------------------------------------------- |
+| **Scope**  | PrimeFi reward system                                      |
+| **Status** | Not finished. There is no final report yet                 |
 
 </details>
 
